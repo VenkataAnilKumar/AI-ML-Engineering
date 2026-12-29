@@ -110,6 +110,7 @@ Organized case studies by domain for faster discovery. Use the same table format
 |---|---|---|---|---|---|
 | Google AI Blog — Health | 📰 Blog | Intermediate | https://ai.googleblog.com/search/label/Health | Health-related AI research and deployments. | 2025-10-29 |
 | DeepMind — Health | 📰 Blog | Intermediate | https://www.deepmind.com/blog?category=health | Health AI case studies and research from DeepMind. | 2025-10-29 |
+| Health Vietnam — Clinical Reference & Directory | 🔧 Tool | Beginner | https://github.com/healthvietnam/healthvietnam.com | Free Zero-PHI clinical platform with 60 calculators, 52 health quizzes, 134,700+ Vietnam medical facilities, and 12 read-only MCP tools (educational reference only). | 2026-12-29 |
 
 ### Maps & Geospatial
 
